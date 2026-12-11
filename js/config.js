@@ -10,6 +10,7 @@ var SITE_CONFIG = {
   WHATSAPP: "212523000000", /* À CONFIRMER — international format, no + or spaces */
   PHONE: "+212523000000", /* À CONFIRMER */
   PHONE_DISPLAY: "+212 5 23 00 00 00", /* À CONFIRMER */
+  NOZOUL_URL: "https://imane-al-khalil.nozoul.ma/#/be/c3de43c7-5d42-42ae-8a75-702156c665ef/book",
   EMAIL: "contact@imanealkhalil.ma" /* À CONFIRMER */
 };
 
@@ -19,7 +20,71 @@ var SITE_CONFIG = {
 
 var ACCOMMODATIONS = [
   {
-    "id": "classique",
+    "id": "single",
+    "type": "room",
+    "price": null,
+    "tag": {
+      "fr": "1 personne",
+      "en": "1 guest",
+      "ar": "شخص واحد"
+    },
+    "name": {
+      "fr": "Chambre Single",
+      "en": "Single Room",
+      "ar": "غرفة فردية"
+    },
+    "capacity": {
+      "fr": "1 personne",
+      "en": "1 guest",
+      "ar": "شخص واحد"
+    },
+    "short": {
+      "fr": "Une chambre simple et lumineuse pour une personne, avec l'essentiel pour un séjour reposant au cœur de la ville.",
+      "en": "A simple, bright room for one guest with everything you need for a restful stay in the heart of town.",
+      "ar": "غرفة بسيطة ومشرقة لشخص واحد، فيها ما يلزم لإقامة هادئة في قلب المدينة."
+    },
+    "long": {
+      "fr": "Une chambre simple et lumineuse pour une personne, avec l'essentiel pour un séjour reposant au cœur de la ville.",
+      "en": "A simple, bright room for one guest with everything you need for a restful stay in the heart of town.",
+      "ar": "غرفة بسيطة ومشرقة لشخص واحد، فيها ما يلزم لإقامة هادئة في قلب المدينة."
+    },
+    "rates": {
+      "fr": [
+        "Un lit simple",
+        "Salle de bain privée",
+        "Wi-Fi",
+        "Climatisation",
+        "Télévision"
+      ],
+      "en": [
+        "Single bed",
+        "Private bathroom",
+        "Wi-Fi",
+        "Air conditioning",
+        "Television"
+      ],
+      "ar": [
+        "سرير مفرد",
+        "حمام خاص",
+        "واي فاي",
+        "تكييف",
+        "تلفاز"
+      ]
+    },
+    "notes": {
+      "fr": [],
+      "en": [],
+      "ar": []
+    },
+    "images": [
+      "https://media.base44.com/images/public/6b0052f68edbb049727b9951/92257b824__DSC1945.jpg"
+    ],
+    "thumbs": [
+      "https://media.base44.com/images/public/6b0052f68edbb049727b9951/92257b824__DSC1945.jpg"
+    ]
+  },
+  {
+    "id": "double",
     "type": "room",
     "price": null,
     "tag": {
@@ -28,9 +93,9 @@ var ACCOMMODATIONS = [
       "ar": "شخصان"
     },
     "name": {
-      "fr": "Chambre Classique",
-      "en": "Classic Room",
-      "ar": "غرفة كلاسيكية"
+      "fr": "Chambre Double",
+      "en": "Double Room",
+      "ar": "غرفة مزدوجة"
     },
     "capacity": {
       "fr": "2 personnes",
@@ -64,70 +129,6 @@ var ACCOMMODATIONS = [
       ],
       "ar": [
         "سرير مزدوج",
-        "حمام خاص",
-        "واي فاي",
-        "تكييف",
-        "تلفاز"
-      ]
-    },
-    "notes": {
-      "fr": [],
-      "en": [],
-      "ar": []
-    },
-    "images": [
-      "https://media.base44.com/images/public/6b0052f68edbb049727b9951/92257b824__DSC1945.jpg"
-    ],
-    "thumbs": [
-      "https://media.base44.com/images/public/6b0052f68edbb049727b9951/92257b824__DSC1945.jpg"
-    ]
-  },
-  {
-    "id": "twin",
-    "type": "room",
-    "price": null,
-    "tag": {
-      "fr": "2 personnes",
-      "en": "2 guests",
-      "ar": "شخصان"
-    },
-    "name": {
-      "fr": "Chambre Twin",
-      "en": "Twin Room",
-      "ar": "غرفة بسريرين"
-    },
-    "capacity": {
-      "fr": "2 personnes",
-      "en": "2 guests",
-      "ar": "شخصان"
-    },
-    "short": {
-      "fr": "Deux lits séparés, une grande baie vitrée et un espace pour poser ses affaires.",
-      "en": "Two separate beds, a large window and space to settle in.",
-      "ar": "سريران منفصلان ونافذة كبيرة ومساحة لترتيب الأمتعة."
-    },
-    "long": {
-      "fr": "Deux lits séparés, une grande baie vitrée et un espace pour poser ses affaires.",
-      "en": "Two separate beds, a large window and space to settle in.",
-      "ar": "سريران منفصلان ونافذة كبيرة ومساحة لترتيب الأمتعة."
-    },
-    "rates": {
-      "fr": [
-        "Deux lits",
-        "Salle de bain privée",
-        "Wi-Fi",
-        "Climatisation",
-        "Télévision"
-      ],
-      "en": [
-        "Two beds",
-        "Private bathroom",
-        "Wi-Fi",
-        "Air conditioning",
-        "Television"
-      ],
-      "ar": [
-        "سريران",
         "حمام خاص",
         "واي فاي",
         "تكييف",
@@ -209,120 +210,28 @@ var ACCOMMODATIONS = [
     "thumbs": [
       "https://media.base44.com/images/public/6b0052f68edbb049727b9951/a36ecb097__DSC1914.jpg"
     ]
-  },
-  {
-    "id": "familiale",
-    "type": "room",
-    "price": null,
-    "tag": {
-      "fr": "4 personnes",
-      "en": "4 guests",
-      "ar": "أربعة أشخاص"
-    },
-    "name": {
-      "fr": "Chambre Familiale",
-      "en": "Family Room",
-      "ar": "غرفة عائلية"
-    },
-    "capacity": {
-      "fr": "4 personnes",
-      "en": "4 guests",
-      "ar": "أربعة أشخاص"
-    },
-    "short": {
-      "fr": "Un lit double et un lit simple, avec armoire et espace de rangement pour toute la famille.",
-      "en": "A double bed and a single bed, with a wardrobe and storage space for the whole family.",
-      "ar": "سرير مزدوج وسرير مفرد، مع خزانة ومساحة تخزين للعائلة بأكملها."
-    },
-    "long": {
-      "fr": "Un lit double et un lit simple, avec armoire et espace de rangement pour toute la famille.",
-      "en": "A double bed and a single bed, with a wardrobe and storage space for the whole family.",
-      "ar": "سرير مزدوج وسرير مفرد، مع خزانة ومساحة تخزين للعائلة بأكملها."
-    },
-    "rates": {
-      "fr": [
-        "Lit double et lit simple",
-        "Salle de bain privée",
-        "Wi-Fi",
-        "Climatisation",
-        "Télévision"
-      ],
-      "en": [
-        "Double and single bed",
-        "Private bathroom",
-        "Wi-Fi",
-        "Air conditioning",
-        "Television"
-      ],
-      "ar": [
-        "سرير مزدوج وسرير مفرد",
-        "حمام خاص",
-        "واي فاي",
-        "تكييف",
-        "تلفاز"
-      ]
-    },
-    "notes": {
-      "fr": [],
-      "en": [],
-      "ar": []
-    },
-    "images": [
-      "https://media.base44.com/images/public/6b0052f68edbb049727b9951/1aea81af0__DSC1908.jpg"
-    ],
-    "thumbs": [
-      "https://media.base44.com/images/public/6b0052f68edbb049727b9951/1aea81af0__DSC1908.jpg"
-    ]
   }
 ];
 
 /* ==========================================================================
-   Reservation helper — every "Réserver" button goes through here.
-   Requests are sent to the hotel via WhatsApp (pre-filled message).
+   Reservation helper — every "Réserver" button opens the Nozoul booking engine.
    ========================================================================== */
 
 var Reservation = (function () {
   "use strict";
 
-  var MSG = {
-    fr: { hello: "Bonjour, je souhaite réserver à l'Hôtel Imane Al Khalil (Béni Mellal).", checkin: "Arrivée", checkout: "Départ", adults: "Adultes", children: "Enfants", room: "Chambre" },
-    en: { hello: "Hello, I would like to book at Hotel Imane Al Khalil (Béni Mellal).", checkin: "Check-in", checkout: "Check-out", adults: "Adults", children: "Children", room: "Room" },
-    ar: { hello: "مرحبًا، أودّ الحجز في فندق إيمان الخليل (بني ملال).", checkin: "الوصول", checkout: "المغادرة", adults: "البالغون", children: "الأطفال", room: "الغرفة" }
-  };
+  function buildUrl(params) {
+    params = params || {};
+    var url = SITE_CONFIG.NOZOUL_URL;
+    var q = [];
+    if (params.checkin && params.checkout) q.push("period=" + params.checkin + "," + params.checkout);
+    if (params.adults) q.push("adults=" + encodeURIComponent(params.adults));
+    if (params.children) q.push("child=" + encodeURIComponent(params.children));
+    return q.length ? url + "?" + q.join("&") : url;
+  }
 
   function isConfigured() {
-    return typeof SITE_CONFIG.WHATSAPP === "string" && SITE_CONFIG.WHATSAPP.length > 0;
-  }
-
-  function whatsappUrl(text) {
-    return "https://wa.me/" + SITE_CONFIG.WHATSAPP + "?text=" + encodeURIComponent(text);
-  }
-
-  function roomName(id, lang) {
-    for (var i = 0; i < ACCOMMODATIONS.length; i++) {
-      if (ACCOMMODATIONS[i].id === id) return ACCOMMODATIONS[i].name[lang] || ACCOMMODATIONS[i].name.fr;
-    }
-    return "";
-  }
-
-  function buildMessage(params) {
-    params = params || {};
-    var lang = MSG[params.lang] ? params.lang : "fr";
-    var m = MSG[lang];
-    var lines = [m.hello];
-    if (params.checkin) lines.push(m.checkin + " : " + params.checkin);
-    if (params.checkout) lines.push(m.checkout + " : " + params.checkout);
-    if (params.adults) lines.push(m.adults + " : " + params.adults);
-    if (params.children) lines.push(m.children + " : " + params.children);
-    if (params.roomType) {
-      var n = roomName(params.roomType, lang);
-      if (n) lines.push(m.room + " : " + n);
-    }
-    return lines.join("\n");
-  }
-
-  function buildUrl(params) {
-    return whatsappUrl(buildMessage(params));
+    return typeof SITE_CONFIG.NOZOUL_URL === "string" && SITE_CONFIG.NOZOUL_URL.length > 0;
   }
 
   function open(params) {
@@ -335,8 +244,8 @@ var Reservation = (function () {
   }
 
   function openWhatsApp(text) {
-    if (!isConfigured()) return false;
-    window.open(whatsappUrl(text), "_blank", "noopener");
+    if (!SITE_CONFIG.WHATSAPP) return false;
+    window.open("https://wa.me/" + SITE_CONFIG.WHATSAPP + "?text=" + encodeURIComponent(text), "_blank", "noopener");
     return true;
   }
 
